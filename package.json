@@ -1,0 +1,13 @@
+{
+  "name": "aic-cli",
+  "version": "1.0.0",
+  "description": "AI Command Helper - 使用大模型生成或修正命令",
+  "bin": {
+    "aic": "./aic.js"
+  },
+  "keywords": ["ai", "cli", "command", "helper"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
